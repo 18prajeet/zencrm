@@ -1,4 +1,5 @@
 import './globals.css'
+import Navbar from '@/components/Navbar'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 
@@ -20,7 +21,11 @@ export default function RootLayout({
         suppressHydrationWarning
         className={`${inter.className} bg-black text-white`}
       >
-        {children}
+        <Navbar />
+      <div className="pt-16">
+      {children}
+      </div>
+
       </body>
     </html>
   )
